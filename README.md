@@ -12,7 +12,7 @@ A bar widget for the [Omarchy](https://omarchy.org) shell that shows which chat 
 ## Install
 
 ```bash
-omarchy plugin add git@github.com:iwonderdesigns/omarchy-plugin-messages.git
+omarchy plugin add https://github.com/iwonderdesigns/omarchy-plugin-messages.git
 omarchy bar put iwonderdesigns.omarchy-plugin-messages --after omarchy.weather
 ```
 
