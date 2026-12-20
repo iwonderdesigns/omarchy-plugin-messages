@@ -13,7 +13,7 @@ A bar widget for the [Omarchy](https://omarchy.org) shell that shows which chat 
 
 ```bash
 omarchy plugin add https://github.com/iwonderdesigns/omarchy-plugin-messages.git
-omarchy bar put iwonderdesigns.omarchy-plugin-messages --after omarchy.weather
+omarchy bar put iwonderdesigns.messages --after omarchy.weather
 ```
 
 ## Choose apps
@@ -36,12 +36,12 @@ The settings are stored with the widget's entry in `~/.config/omarchy/shell.json
 Bind a key to this command to open and close the card:
 
 ```bash
-omarchy-shell shell toggle iwonderdesigns.omarchy-plugin-messages '{}'
+omarchy-shell shell toggle iwonderdesigns.messages '{}'
 ```
 
 ## How it works
 
-The widget reads the files Omarchy's notification service keeps in `~/.local/state/omarchy/notifications/`. It makes no network requests. When each app was last read is kept in `~/.local/state/iwonderdesigns.omarchy-plugin-messages.json`. Omarchy keeps closed notifications for a limited time, so old ones drop off the count.
+The widget reads the files Omarchy's notification service keeps in `~/.local/state/omarchy/notifications/`. It makes no network requests. When each app was last read is kept in `~/.local/state/iwonderdesigns.messages.json`. Omarchy keeps closed notifications for a limited time, so old ones drop off the count.
 
 Notification text is always drawn as plain text, never as rich text.
 

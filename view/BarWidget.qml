@@ -13,10 +13,10 @@ import "Messages.js" as Messages
 // notification service keeps, and remembers when each app was last looked at.
 BarWidget {
   id: root
-  moduleName: "iwonderdesigns.omarchy-plugin-messages"
+  moduleName: "iwonderdesigns.messages"
 
   property string notificationsDir: Quickshell.env("HOME") + "/.local/state/omarchy/notifications"
-  property string stateFile: Quickshell.env("HOME") + "/.local/state/iwonderdesigns.omarchy-plugin-messages.json"
+  property string stateFile: Quickshell.env("HOME") + "/.local/state/iwonderdesigns.messages.json"
 
   readonly property var appIds: setting("apps", ["teams", "thunderbird"])
   readonly property var apps: Messages.pick(appIds)
@@ -31,7 +31,7 @@ BarWidget {
   property bool popupOpen: false
   property bool settingsOpen: false
   // open, close and opened let a key binding toggle the card:
-  // omarchy-shell shell toggle iwonderdesigns.omarchy-plugin-messages
+  // omarchy-shell shell toggle iwonderdesigns.messages
   readonly property bool opened: popupOpen
   function open() { popupOpen = true }
   function close() { popupOpen = false }
