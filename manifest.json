@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "iwonderdesigns.omarchy-plugin-messages",
+  "name": "Messages waiting",
+  "version": "1.2.0",
+  "author": "iwonderdesigns",
+  "description": "Shows which chat and mail apps have notifications waiting",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "view/BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Messages waiting",
+    "description": "Shows which chat and mail apps have notifications waiting",
+    "category": "Status",
+    "allowMultiple": false,
+    "defaultSection": "centerEnd",
+    "defaults": { "apps": ["teams", "thunderbird"], "countDismissed": true },
+    "schema": [
+      {
+        "key": "apps",
+        "type": "multiselect",
+        "label": "Apps",
+        "description": "Which apps to count.",
+        "options": [
+          { "value": "teams", "label": "Microsoft Teams" },
+          { "value": "thunderbird", "label": "Thunderbird" },
+          { "value": "omamail", "label": "Omamail" },
+          { "value": "slack", "label": "Slack" },
+          { "value": "discord", "label": "Discord" },
+          { "value": "whatsapp", "label": "WhatsApp" },
+          { "value": "signal", "label": "Signal" },
+          { "value": "telegram", "label": "Telegram" },
+          { "value": "google-messages", "label": "Google Messages" },
+          { "value": "hey", "label": "HEY" },
+          { "value": "zoom", "label": "Zoom" }
+        ]
+      },
+      {
+        "key": "countDismissed",
+        "type": "boolean",
+        "label": "Keep counting dismissed notifications",
+        "description": "On, closing a pop-up without opening it leaves it counted until you open the app.",
+        "defaultValue": true
+      }
+    ]
+  }
+}

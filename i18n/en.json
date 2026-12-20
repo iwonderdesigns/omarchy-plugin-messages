@@ -1,0 +1,17 @@
+{
+  "title": "Messages waiting",
+  "tooltip": {
+    "one": "%1 message waiting",
+    "other": "%1 messages waiting"
+  },
+  "more": {
+    "one": "%1 more",
+    "other": "%1 more"
+  },
+  "markAllRead": "Mark all read",
+  "empty": "No messages waiting",
+  "settings": "Choose apps",
+  "back": "Back to messages",
+  "otherApps": "Other apps that sent notifications",
+  "countDismissed": "Keep counting dismissed pop-ups"
+}
